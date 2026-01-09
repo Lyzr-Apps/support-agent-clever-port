@@ -1,0 +1,27 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "69614596c57d451439d4cce2",
+  "test_message": "What are your pricing options?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-09T18:15:37.226047",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "I don't have that specific information in my knowledge base. I recommend contacting our support team at [contact method] for assistance.",
+      "sources": [],
+      "confidence": "low",
+      "suggested_actions": [
+        "Contact customer support for pricing information",
+        "Visit the pricing section of the website if available"
+      ],
+      "needs_human_support": true
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T02:35:10Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"I don't have that specific information in my knowledge base. I recommend contacting our support team at [contact method] for assistance.\",\n    \"sources\": [],\n    \"confidence\": \"low\",\n    \"suggested_actions\": [\"Contact customer support for pricing information\", \"Visit the pricing section of the website if available\"],\n    \"needs_human_support\": true\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-19T02:35:10Z\"\n  }\n}"
+}

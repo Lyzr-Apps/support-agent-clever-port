@@ -1,0 +1,85 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "Customer Query",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 200 }
+      },
+      {
+        "id": "support_agent",
+        "type": "Agent",
+        "label": "Customer Support Agent",
+        "nodeCategory": "agent",
+        "position": { "x": 400, "y": 200 },
+        "data": {
+          "agent_id": "69614596c57d451439d4cce2",
+          "agent_name": "Customer Support Agent",
+          "agent_type": "Single",
+          "provider": "OpenAI",
+          "model": "gpt-4.1",
+          "temperature": 0.3,
+          "top_p": 1,
+          "has_knowledge_base": true,
+          "rag_id": "69614586ee18986913060e08",
+          "rag_name": "websiteknowledgebasep028"
+        }
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Support Response",
+        "nodeCategory": "end",
+        "position": { "x": 700, "y": 200 }
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "support_agent"
+      },
+      {
+        "source": "support_agent",
+        "target": "response_output"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "69614596c57d451439d4cce2",
+      "name": "Customer Support Agent",
+      "type": "Single",
+      "description": "Answers customer queries by searching website knowledge base, maintains conversational context, provides accurate product/service information, and gracefully handles queries outside its knowledge scope",
+      "agent_role": "Customer Support Specialist",
+      "agent_goal": "Provide accurate, helpful responses to customer queries using the website knowledge base while maintaining conversational context and gracefully handling out-of-scope questions",
+      "provider_id": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "69614586ee18986913060e08",
+      "rag_name": "websiteknowledgebasep028",
+      "knowledge_base_name": "Website Knowledge Base",
+      "trigger": "Send button on Chat Interface",
+      "response_schema_file": "response_schemas/customer_support_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69614586ee18986913060e08",
+      "rag_name": "websiteknowledgebasep028",
+      "collection_name": "websiteknowledgebasep028",
+      "name": "Website Knowledge Base",
+      "description": "Customer website content for support queries",
+      "used_by_agents": ["69614596c57d451439d4cce2"]
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-01-09T00:00:00Z",
+    "total_agents": 1,
+    "total_knowledge_bases": 1,
+    "workflow_type": "single_agent"
+  }
+}

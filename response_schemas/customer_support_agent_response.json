@@ -1,0 +1,62 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "69614596c57d451439d4cce2",
+  "agent_purpose": "assistant",
+  "description": "Provides customer support responses with answer text, knowledge base sources, confidence level, suggested actions, and flag for human escalation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "string",
+      "suggested_actions": [
+        "string"
+      ],
+      "needs_human_support": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "I don't have that specific information in my knowledge base. I recommend contacting our support team at [contact method] for assistance.",
+      "sources": [],
+      "confidence": "low",
+      "suggested_actions": [
+        "Contact customer support for pricing information",
+        "Visit the pricing section of the website if available"
+      ],
+      "needs_human_support": true
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T02:35:10Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T18:15:37.230204",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "I don't have that specific information in my knowledge base. I recommend contacting our support team at [contact method] for assistance.",
+      "sources": [],
+      "confidence": "low",
+      "suggested_actions": [
+        "Contact customer support for pricing information",
+        "Visit the pricing section of the website if available"
+      ],
+      "needs_human_support": true
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T02:35:10Z"
+    }
+  },
+  "test_passed": true
+}
